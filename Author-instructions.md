@@ -64,5 +64,5 @@ Finally add links to all resources you used for this publication.
 
 ### Example of a more elaborate publication
 
-[Project Reporting Example](https://github.com/elixir-europe/BioHackathon-projects-2019/wiki/Project Reporting Example)
+[Project Reporting Example](https://github.com/elixir-europe/BioHackathon-projects-2019/wiki/ProjectReportingExample)
 
