@@ -31,9 +31,9 @@ Also provide a URL to your Jupyter notebook/github repo and data (as research ob
 The general idea is that we will compile a metadocument as the biohackathon 2019 report. When every project sticks
 to this layout the reader knows what to expect when reading about every project. This is about the reader experience rather than the author experience! So please stick with this 'flow'.
 
-### Example of a publication:
+### Example of a very short publication:
 
-Making the Sequence Read Archive public and searchable
+Title: Making the Sequence Read Archive public and searchable
 
 **(State the problem)** Information from next-generation sequencing experiments is separately archived
 to different databases including: the Sequence Read Archive (SRA) (Leinonen et
@@ -59,4 +59,10 @@ Authors (surname, letters) (year). Title. Journal ref. DOI.
         S., et al. (2017). Japan’s 827 initiative on rare and undiagnosed diseases
         (IRUD): towards an end to the diagnostic odyssey. Eur. J. 828 Hum. Genet. 25,
         1025
+
+Finally add links to all resources you used for this publication.
+
+### Example of a more elaborate publication
+
+[Project Reporting Example](https://github.com/elixir-europe/BioHackathon-projects-2019/wiki/Project Reporting Example)
 
