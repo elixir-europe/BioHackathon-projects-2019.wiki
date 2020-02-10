@@ -3,7 +3,7 @@
 Link your wiki page related to your group effort here.
 
 
-* 5: Disease and pathway maps for Rare Diseases
+* 5: [Disease and pathway maps for Rare Diseases](https://github.com/elixir-europe/BioHackathon-projects-2019/blob/master/projects/5/report/report.md)
 * 6: Copy Number Variation Beacon
 * 8: Scalable delivery of FAIR training in Life Sciences using Galaxy and the Carpentries training material
 * 7: Towards seamless Galaxy and InterMine integration: Enhanced region analysis
